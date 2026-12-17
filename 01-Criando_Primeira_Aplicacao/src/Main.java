@@ -8,9 +8,13 @@ public class Main {
         boolean incluidoNoPlano = false;
         double notaFilme = 8.1;
 
-        double media = (9.0 + 7.2 + 8.0) / 3;
+        double media = (9.2 + 7.0 + 8.3) / 3;
         System.out.println(media);
         String sinopse = "Filme de ação baseado nos quadrinhos da Marvel Comics";
         System.out.println(sinopse);
+
+        int classificacao;
+        classificacao = (int) media / 2; // casting explicito
+        System.out.println(classificacao);
     }
 }
