@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/01-Criando_Primeira_Aplicacao.iml" filepath="$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/01-Criando_Primeira_Aplicacao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02-Aplicando_Orientacao_Objetos/02-Aplicando_Orientacao_Objetos.iml" filepath="$PROJECT_DIR$/02-Aplicando_Orientacao_Objetos/02-Aplicando_Orientacao_Objetos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/desafio_aula01/desafio_aula01.iml" filepath="$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/desafio_aula01/desafio_aula01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/desafio_aula02/desafio_aula02.iml" filepath="$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/desafio_aula02/desafio_aula02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/desafio_aula03/desafio_aula03.iml" filepath="$PROJECT_DIR$/01-Criando_Primeira_Aplicacao/desafio_aula03/desafio_aula03.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/formacao-java-alura.iml" filepath="$PROJECT_DIR$/.idea/formacao-java-alura.iml" />
+    </modules>
+  </component>
+</project>
